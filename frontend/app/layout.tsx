@@ -36,8 +36,8 @@ export const viewport: Viewport = {
 }
 
 const SITE_URL = "https://ujamaadao.org"
-const OG_TITLE = "UjamaaDAO — Ward Sovereignty Platform"
-const OG_DESC  = "Cooperative governance, community projects, and economic sovereignty for Kenyan wards."
+const OG_TITLE = "UjamaaDAO — Harambee… with receipts"
+const OG_DESC  = "Neighbors pool money, vote together, and see exactly what gets built. Governance, community projects and a marketplace for Kenyan wards."
 
 export const metadata: Metadata = {
   title: {

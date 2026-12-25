@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og"
 
 export const runtime = "edge"
-export const alt = "UjamaaDAO — Ward Sovereignty Platform"
+export const alt = "UjamaaDAO — Harambee… with receipts"
 export const size = { width: 1200, height: 630 }
 export const contentType = "image/png"
 
@@ -72,7 +72,7 @@ export default function OgImage() {
               maxWidth: "800px",
             }}
           >
-            Ward Sovereignty Platform
+            Harambee… with receipts.
           </div>
 
           {/* Sub */}
@@ -84,7 +84,7 @@ export default function OgImage() {
               maxWidth: "680px",
             }}
           >
-            Governance · Community Projects · Economic Sovereignty
+            Pool it · Vote it · Prove it
           </div>
 
           {/* Amber bar */}
