@@ -1,6 +1,6 @@
 # UjamaaDAO
 
-UjamaaDAO is a neighborhood sovereignty platform for Kenyan wards — cooperative governance, community project funding, and a marketplace for skills and goods, rooted in Ujamaa philosophy (cooperative economics, familyhood).
+UjamaaDAO — *Harambee… with receipts.* A platform for Kenyan wards: cooperative governance, community project funding, and a marketplace for skills and goods, rooted in Ujamaa philosophy (cooperative economics, familyhood).
 
 **Core premise:** Real wards become self-reliant economic, governance, and resilience units. Money and labor are traceable to measurable outcomes — a borehole drilled, a skill trained, clean water flowing.
 

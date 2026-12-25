@@ -1,7 +1,7 @@
 {
   "name": "UjamaaDAO",
   "short_name": "UjamaaDAO",
-  "description": "Cooperative governance, community projects, and economic sovereignty for Kenyan wards.",
+  "description": "Neighbors pool money, vote together, and see exactly what gets built. Governance, community projects and a marketplace for Kenyan wards.",
   "start_url": "/dashboard",
   "display": "standalone",
   "orientation": "portrait",
